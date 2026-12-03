@@ -1,0 +1,29 @@
+{
+  "name": "Emby",
+  "localizedNames": {
+    "zh": "Emby 播放器",
+    "en": "Emby Player"
+  },
+  "description": "Emby 客户端：杜比视界 / 全景声片源直连原生播放，不让服务器转码降级；继续观看、媒体库、搜索、剧集按季、续播、进度同步、字幕音轨切换、下一集。",
+  "localizedDescriptions": {
+    "zh": "Emby 客户端：杜比视界 / 全景声片源直连原生播放，不让服务器转码降级；继续观看、媒体库、搜索、剧集按季、续播、进度同步、字幕音轨切换、下一集。",
+    "en": "Emby client: plays Dolby Vision / Atmos sources directly with native playback instead of server transcoding; continue watching, libraries, search, seasons, resume, progress sync, subtitle and audio switching, next episode."
+  },
+  "version": "1.0.0",
+  "author": {
+    "name": "ios151",
+    "email": null,
+    "homepage": "https://github.com/ios151"
+  },
+  "contributors": [],
+  "remoteResource": {
+    "url": "https://raw.githubusercontent.com/ios151/Scripting/main/dist/Emby.zip"
+  },
+  "icon": "play.tv.fill",
+  "color": "rgba(82, 181, 75, 1)",
+  "iconImage": null,
+  "entry": "index.tsx",
+  "permissions": null,
+  "intentInputTypes": [],
+  "runInApp": false
+}

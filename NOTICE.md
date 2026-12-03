@@ -18,6 +18,7 @@
 | `JavBus/` | 功能、接口与文案移植自 Nicked639 的 JSBox 脚本 JavBus 9.2，代码用 TypeScript 重写（见下） |
 | `快捷指令签名/` | 本项目独立实现，没有拷贝任何上游源码；签名流程参考了 0xilis 的格式研究（见下） |
 | `天气小组件/` | 本项目独立实现；版面和刷新规则移植自作者自己的虚拟定位 App（RoamControl）里的天气功能；数据来自彩云天气和 Open-Meteo（见下） |
+| `Emby/` | 本项目独立实现；接口按 Emby 官方 SDK 和 wiki 写，非 Emby 官方客户端（见下） |
 | `skills/shortcut-signer/` | 本项目原创；知识库里动作和参数的核对用到了公开资料，只引用事实、没有复制代码或数据（见下） |
 | `_selftest/` | 本项目原创 |
 | `dev-loopback/` | 本项目原创 |
@@ -190,6 +191,17 @@ Apple、iOS、Shortcuts（快捷指令）是 Apple Inc. 的商标，本脚本与
 
 版面、刷新规则（15 分钟 / 5 公里）、逐小时数据的拼装和天气代码的对应表，移植自作者自己的虚拟定位 App RoamControl
 （基于上面列的 Roam Control 修改）里的天气功能——那部分是作者在自己的修改版里写的，不是上游的代码。源码注释里说的「RoamControl」就是它。
+
+---
+
+## Emby 播放器
+
+`Emby/` 的代码是自己用 TypeScript 写的，**没有拷贝 Emby 官方客户端或别的第三方客户端的源码**。
+
+- 非 Emby 官方客户端，和 Emby 没有关系；「Emby」是其所有者的商标。
+- 接口、字段、枚举对照的是官方 SDK 仓库 [MediaBrowser/Emby.SDK](https://github.com/MediaBrowser/Emby.SDK) 里的 OpenAPI 描述，认证、播放、进度上报的用法照官方 [wiki](https://github.com/MediaBrowser/Emby/wiki)；只用到事实性接口。
+- 「用别的播放器打开」里的 SenPlayer、Infuse、VLC、nPlayer 是各自独立的 App，这里只按它们公开的链接格式把播放地址交出去；默认的请求 User-Agent 写的是 SenPlayer 的（有的服务器只放行常见的播放器），设置里能改回系统默认。
+- 详情页的外部链接（IMDb、TMDB、TheTVDB、豆瓣、Trakt）和预告片只是交给系统打开，不请求、不抓取这些网站。
 
 ---
 

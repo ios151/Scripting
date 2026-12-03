@@ -15,6 +15,7 @@
 | **[JavBus](docs/JavBus.md)** | JavBus 非官方客户端（移植自 JSBox 脚本 JavBus 9.2）：检索、女优与分类、收藏、磁链、预览与字幕、推荐（网友推荐走社区推荐服务）。含成人内容 | 1.2.0 | Scripting 3.3.0+ · 能访问 javbus.com · 18+ | [⬇️ 一键安装](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fios151%2FScripting%2Fmain%2Fdist%2FJavBus.zip%22%5D) |
 | **[快捷指令签名](docs/快捷指令签名.md)** | 在手机本机给快捷指令签名：自己生成根证书，装上并信任后，签出能直接导入的 `.shortcut`；不要服务器、不要 Mac、不靠第三方签名服务。带分享面板入口，也能被别的脚本调用（含结构检查） | 0.1.0 | Scripting 3.3.0+ · 只在 iOS 27.2 上验证过 · 手机上要装并信任一张自己生成的证书 | [⬇️ 一键安装](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fios151%2FScripting%2Fmain%2Fdist%2FShortcutSigner.zip%22%5D) |
 | **[天气小组件](docs/天气小组件.md)** | 主屏幕和锁屏的天气小组件：跟着当前定位或固定城市；逐小时、未来几天、体感湿度风空气质量、天气预警徽章。数据默认走内置的彩云天气接口（001 提供），可换成自己的接口，或者备用的 Open-Meteo | 1.4.0 | Scripting（按 3.3.0 开发，旧版本没试过）· 要允许定位（或选固定城市） | [⬇️ 一键安装](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fios151%2FScripting%2Fmain%2Fdist%2FWeatherWidget.zip%22%5D) |
+| **[Emby 播放器](docs/Emby.md)** | Emby 客户端，也能放视频链接和本机视频文件：杜比视界、全景声片源直连原生播放，不让服务器转码降级；多个媒体库账号、多线路、继续观看、海报墙、搜索、续播、字幕音轨、下一集 | 1.0.0 | TestFlight 版 Scripting（按 2026-11-28 的版本开发，更旧的没试过） | [⬇️ 一键安装](https://www.scripting.fun/import_scripts/?urls=%5B%22https%3A%2F%2Fraw.githubusercontent.com%2Fios151%2FScripting%2Fmain%2Fdist%2FEmby.zip%22%5D) |
 
 每个脚本的详细说明、已知限制、更新记录点进「脚本」那一列。
 
@@ -24,6 +25,7 @@
 **JavBus 同样不发 Release**，一键安装装到的始终是最新版，改了什么见它文档末尾的「更新记录」。
 **快捷指令签名也不发 Release**，一键安装装到的始终是最新版，改了什么翻提交记录。
 **天气小组件同样不发 Release**，一键安装装到的始终是最新版，改了什么见它文档末尾的「更新记录」。
+**Emby 播放器同样不发 Release**，一键安装装到的始终是最新版，改了什么见它文档末尾的「更新记录」。
 
 > ### ⚠️ 必须是 TestFlight 版的 Scripting
 >
@@ -144,3 +146,5 @@ JSBox 脚本 JavBus 9.2，原脚本同样没有找到公开的许可声明。
 或违反任何第三方服务的规则。
 
 JavBus 是非官方客户端，不提供任何内容，所有数据来自第三方站点，可用性不受本项目控制。**含成人内容，未满十八岁禁止使用。**
+
+Emby 播放器是非官方客户端，不提供任何内容，只连你自己添加的服务器；账号密码和登录凭证只存在本机钥匙串。
