@@ -467,8 +467,7 @@ if (Script.env !== "index") return;   // ← 2.7.1 的错
 时 reject（dts：`Audio failure resolves to false; access errors reject`）。
 按环境名预判等于替它回答，而它的答案和文档不一致。
 
-**这条问过 Scripting 作者，答复是「去掉就行」。** 不是真机碰巧能跑，是上游确认
-的行为。dts `global.d.ts:16042` 那句 `Only available in Script.env === "index"`
+dts `global.d.ts:16042` 那句 `Only available in Script.env === "index"`
 到 2026-10-16 的 TF 版本为止仍然这么写，别再照它加回来。
 
 #### 但 `ScriptSession.register` 的那个判断是对的，别一起删
@@ -477,7 +476,7 @@ if (Script.env !== "index") return;   // ← 2.7.1 的错
 if (Script.env !== "index" && Script.env !== "home_screen") return;   // ← 保留
 ```
 
-同样问过作者，答复是「这个没错」。和上面那条的区别在于：
+和上面那条的区别在于：
 
 | | `BackgroundKeeper`（16042） | `ScriptSession.register`（170） |
 |---|---|---|
